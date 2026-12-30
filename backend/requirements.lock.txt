@@ -1,0 +1,20 @@
+# 已验证依赖锁定文件（Python 3.12.4 / Windows，验证日期 2026-12-30）
+# 安装命令：pip install -r backend/requirements.lock.txt
+# 与 requirements.txt（最低版本约束）配套：追求可复现时优先使用本文件。
+pandas==2.2.2
+numpy==1.26.4
+statsmodels==0.14.2
+scipy==1.13.1
+scikit-learn==1.4.2
+duckdb==2.0.1
+fastapi==0.168.5
+uvicorn==0.58.0
+pydantic==2.14.4
+joblib==1.4.2
+openpyxl==3.1.2
+pytest==7.4.4
+httpx==0.26.0
+python-multipart==0.0.37
+matplotlib==3.8.4
+reportlab==5.2.0
+PyMuPDF==2.3
